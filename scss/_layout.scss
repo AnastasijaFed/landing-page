@@ -1,0 +1,19 @@
+@use 'variables' as *;
+
+.container {
+  width: min(90%, 1200px);
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+
+.blend__inner {
+  width: min(90%, 1100px);
+  margin-inline: auto;
+}
+
+
+.faq__inner {
+  width: min(90%, 900px);
+  margin-inline: auto;
+}
